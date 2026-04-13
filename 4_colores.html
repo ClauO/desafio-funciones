@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desafío 3 - 4 Colores</title>
+    <style>
+      .container-cuadros {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 30px;
+      }
+
+      section {
+        margin-top: 40px;
+        padding-top: 20px;
+        border-top: 2px solid #eee;
+      }
+
+      #container-nuevos-divs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <a
+      href="index.html"
+      style="display: inline-block; margin-top: 20px; margin-bottom: 20px"
+      >Volver al Index</a
+    >
+
+    <section>
+      <h2>1. Cambio de color al click</h2>
+      <div class="container-cuadros">
+        <div
+          id="divBlue"
+          style="width: 200px; height: 200px; background-color: blue"
+        ></div>
+        <div
+          id="divRed"
+          style="width: 200px; height: 200px; background-color: red"
+        ></div>
+        <div
+          id="divGreen"
+          style="width: 200px; height: 200px; background-color: green"
+        ></div>
+        <div
+          id="divYellow"
+          style="width: 200px; height: 200px; background-color: yellow"
+        ></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Selector de color (Teclas A, S, D)</h2>
+      <div
+        id="key"
+        style="
+          width: 200px;
+          height: 200px;
+          background-color: white;
+          border: 1px solid black;
+        "
+      ></div>
+    </section>
+
+    <section>
+      <h2>3. Generador de cuadros (Teclas Q, W, E)</h2>
+      <p>Presiona las teclas para ver los cuadros aparecer aquí abajo:</p>
+      <div id="container-nuevos-divs"></div>
+    </section>
+
+    <script src="assets/js/4_colores.js"></script>
+  </body>
+</html>
